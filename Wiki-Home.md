@@ -4,6 +4,13 @@ This project is designed for folks interested in writing VBScript (for Windows c
 
 [Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No!
 
+### Features / Facets
+
+- A unit testing framework
+- A logger
+- A documention generator
+- A dependency manager
+
 ### Getting Started
 
 After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes in their current location. If you move the folder, you will need to rerun Setup.vbs to register
