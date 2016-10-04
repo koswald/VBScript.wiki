@@ -9,7 +9,7 @@
 
 # Features
 
-- A unit testing framework.
+- A unit testing framework
 - A logger
 - A documention generator
 - A dependency manager
