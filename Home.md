@@ -1,22 +1,20 @@
-# Welcome to the VBScript wiki!
+### Welcome to Karl's VBScript wiki!
 
-This project is designed for folks interested in writing VBScript (for Windows computers). 
-
-[Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No!
+[Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No! This project is designed for folks interested in writing VBScript (for Windows computers). 
 
 [Features](#features)  
 [Getting Started](#getting-started)  
 [Running the Tests](#running-the-tests)  
 [Generating the Documentation](#generating-the-documentation)
 
-### Features
+# Features
 
-- A unit testing framework
+- A unit testing framework. This is the testing framework for VBScript written in VBScript
 - A logger
 - A documention generator
 - A dependency manager
 
-### Getting Started
+# Getting Started
 
 After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes in their current location. If you move the folder, you will need to rerun Setup.vbs to register
 
@@ -36,10 +34,10 @@ When you double click the file, a Notepad window should open containing a line l
 
 showing the time the log entry was made, and the filename of the script that made it.
 
-### Running the Tests
+# Running the Tests
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`.
 
-### Generating the Documentation
+# Generating the Documentation
 
 Go to the examples folder and double click the file Generate-the-docs.vbs.
