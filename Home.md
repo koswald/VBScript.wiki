@@ -42,4 +42,4 @@ The TestingFramework class is called from each spec file, and contains the asser
 
 # Generating the Documentation
 
-To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. For now, the documentation is in HTML. Markdown would be nice too. Maybe that will be next.
+To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
