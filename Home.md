@@ -4,6 +4,11 @@ This project is designed for folks interested in writing VBScript (for Windows c
 
 [Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No!
 
+[Features]
+[Getting Started](#getting-started)
+[Running the Tests](#running-the-tests)
+[Generating the Documentation](#generating-the-documentation)
+
 ### Features
 
 - A unit testing framework
@@ -31,10 +36,10 @@ When you double click the file, a Notepad window should open containing a line l
 
 showing the time the log entry was made, and the filename of the script that made it.
 
-### Running the tests
+### Running the Tests
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`.
 
-### Generate the documentation
+### Generating the Documentation
 
 Go to the examples folder and double click the file Generate-the-docs.vbs.
