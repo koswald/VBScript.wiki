@@ -34,3 +34,7 @@ showing the time the log entry was made, and the filename of the script that mad
 ### Running the tests
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`.
+
+### Generate the documentation
+
+Go to the examples folder and double click the file Generate-the-docs.vbs.
