@@ -36,9 +36,9 @@ showing the time the log entry was made, and the filename of the script that mad
 
 # Running the Tests
 
-To run the tests, open a console window at the `examples` folder and type `TestLauncher`. 
+To run the tests, open a console window at the `examples` folder and type `TestLauncher`. This will run all the tests in the `spec` folder.
 
-The TestingFramework class is called from each spec file, and contains the assertion handlers. See the `spec` folder for examples of tests. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
+The TestingFramework class is called from each spec file, and contains the assertion handlers. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
 # Generating the Documentation
 
