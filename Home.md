@@ -40,4 +40,4 @@ To run the tests, open a console window at the `examples` folder and type `TestL
 
 # Generating the Documentation
 
-Go to the examples folder and double click the file Generate-the-docs.vbs.
+To generate the documentation, go to the examples folder and double click the file Generate-the-docs.vbs.
