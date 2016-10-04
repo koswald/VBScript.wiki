@@ -16,7 +16,7 @@
 
 # Getting Started
 
-After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes in their current location. If you move the folder, you will need to rerun Setup.vbs to register
+After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
 
 For example, you can create a .vbs script on the desktop named log.vbs with the following code
 
@@ -30,7 +30,7 @@ For example, you can create a .vbs script on the desktop named log.vbs with the 
 
 When you double click the file, a Notepad window should open containing a line like this
 
-     19:24:39 - log.vbs - this is a log entry
+    19:24:39 - log.vbs - this is a log entry
 
 showing the time the log entry was made, and the filename of the script that made it.
 
@@ -38,8 +38,8 @@ showing the time the log entry was made, and the filename of the script that mad
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`. 
 
-The TestingFramework class is called from each spec file. See the `spec` folder for examples of tests. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
+The TestingFramework class is called from each spec file, and contains the assertion handlers. See the `spec` folder for examples of tests. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
 # Generating the Documentation
 
-To generate the documentation, go to the examples folder and double click the file Generate-the-docs.vbs.
+To generate the documentation, go to the examples folder and double click the file Generate-the-docs.vbs. For now, the documentation is in HTML. Markdown would be nice too. Maybe that will be next.
