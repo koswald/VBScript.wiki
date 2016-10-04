@@ -25,7 +25,7 @@ For example, you can create a .vbs script on the desktop named log.vbs with the 
     End With
     Dim log : Set log = New VBSLogger
     log "this is a log entry"
-    log.View
+    log.View 'open the log for viewing
     Set log = Nothing
 
 When you double click the file, a Notepad window should open containing a line like this
