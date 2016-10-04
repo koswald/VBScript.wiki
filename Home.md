@@ -4,12 +4,9 @@ This project is designed for folks interested in writing VBScript (for Windows c
 
 [Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No!
 
-[Features](#features)
-
-[Getting Started](#getting-started)
-
-[Running the Tests](#running-the-tests)
-
+[Features](#features) 
+[Getting Started](#getting-started) 
+[Running the Tests](#running-the-tests) 
 [Generating the Documentation](#generating-the-documentation)
 
 ### Features
