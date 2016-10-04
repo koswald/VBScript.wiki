@@ -9,7 +9,7 @@
 
 # Features
 
-- A unit testing framework
+- A unit test [framework](../class/TestingFramework.vbs) and [runner](../class/VBSRunner.vbs)
 - A logger
 - A documention generator
 - A dependency manager
