@@ -1,4 +1,4 @@
-### Welcome to Karl's VBScript wiki!
+## Welcome to Karl's VBScript wiki!
 
 [Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No! This project is designed for folks interested in writing VBScript (for Windows computers). 
 
