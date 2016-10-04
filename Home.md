@@ -4,7 +4,10 @@ This project is designed for folks interested in writing VBScript (for Windows c
 
 [Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) No!
 
-### Features / Facets
+[[Features|#features]]
+[[Getting Started|#getting-started]]
+
+### Features
 
 - A unit testing framework
 - A logger
