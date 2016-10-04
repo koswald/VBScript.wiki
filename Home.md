@@ -9,7 +9,7 @@
 
 # Features
 
-- A unit testing framework. This could be the only testing framework for VBScript written in VBScript. I know of no other.
+- A unit testing framework. This is the only testing framework for VBScript that I know of that is written in VBScript.
 - A logger
 - A documention generator
 - A dependency manager
@@ -36,7 +36,9 @@ showing the time the log entry was made, and the filename of the script that mad
 
 # Running the Tests
 
-To run the tests, open a console window at the `examples` folder and type `TestLauncher`.
+To run the tests, open a console window at the `examples` folder and type `TestLauncher`. 
+
+The TestingFramework class is called from each spec file. See the `spec` folder for examples of tests. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
 # Generating the Documentation
 
