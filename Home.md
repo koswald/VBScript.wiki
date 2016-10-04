@@ -9,7 +9,7 @@
 
 # Features
 
-- A unit testing framework. This is the testing framework for VBScript written in VBScript
+- A unit testing framework. This could be the only testing framework for VBScript written in VBScript. I know of no other.
 - A logger
 - A documention generator
 - A dependency manager
