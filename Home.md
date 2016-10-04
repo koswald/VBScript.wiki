@@ -13,7 +13,6 @@
 - A logger
 - A documention generator
 - A dependency manager
-- In general, code is encapsulated, commented, readable, reusable, not reused.
 
 # Getting Started
 
