@@ -106,4 +106,4 @@ Sub Main
 End Sub
 ```
 
-By default, the TestRunner looks for files named `*.spec.vbs` (regex `.*\.spec\.vbs`), but this can be changed using the `SetSpecPattern` method.
+By default, the TestRunner looks for files named `*.spec.vbs` (regex `.*\.spec\.vbs`), but this can be changed using the `SetSpecPattern` method. The command line parameter for specifying a single test takes a relative path, not a regular expression.
