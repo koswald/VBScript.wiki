@@ -1,6 +1,6 @@
 ## Welcome to Karl's VBScript wiki!
 
-[Is VBScript or VBA Dead/Dying?](https://isvbscriptdead.com/) Nope. It shipped with Windows&reg; 98 through Windows 10. There's no getting rid of it! This project is designed to support folks interested in writing VBScript. 
+[Is VBScript dead or dying?](https://isvbscriptdead.com/) Nope. It shipped with Windows&reg; 98 through Windows 10. There's no getting rid of it! This project is designed to support folks interested in writing VBScript. 
 
 [Features](#features)  
 [Getting Started](#getting-started)  
