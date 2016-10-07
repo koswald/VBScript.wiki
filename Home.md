@@ -21,7 +21,7 @@
 After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
 
 For example, you can create a .vbs script on the desktop named log.vbs with the following code
-    ```Visual Basic
+    ```vbnet
     With CreateObject("includer")
         Execute(.read("VBSLogger"))
     End With
