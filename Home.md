@@ -46,7 +46,7 @@ The TestingFramework class is called from each spec file, and contains the asser
 
 # Writing a test
 
-Here is a snippet of a [unit test](../blob/master/spec/VBSValidator.vbs)
+Here is a snippet of a [unit test](../blob/master/spec/VBSValidator.spec.vbs)
 
     With CreateObject("includer")
         Execute(.read("VBSValidator"))
