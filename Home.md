@@ -4,8 +4,10 @@
 
 [Features](#features)  
 [Getting Started](#getting-started)  
+[Generating the Documentation](#generating-the-documentation)  
 [Running the Tests](#running-the-tests)  
-[Generating the Documentation](#generating-the-documentation)
+[Writing a test](#writing-a-test)  
+[Running your test](#running-your-test)
 
 # Features
 
@@ -20,13 +22,15 @@ After cloning the project, and running the Setup.vbs in the root folder, you can
 
 For example, you can create a .vbs script on the desktop named log.vbs with the following code
 
-    With CreateObject("includer")
-        Execute(.read("VBSLogger"))
-    End With
-    Dim log : Set log = New VBSLogger
-    log "this is a log entry"
-    log.View 'open the log for viewing
-    Set log = Nothing
+```vb
+With CreateObject("includer")
+    Execute(.read("VBSLogger"))
+End With
+Dim log : Set log = New VBSLogger
+log "this is a log entry"
+log.View 'open the log for viewing
+Set log = Nothing
+```
 
 When you double click the file, a Notepad window should open containing a line like this
 
@@ -34,12 +38,65 @@ When you double click the file, a Notepad window should open containing a line l
 
 showing the time the log entry was made, and the filename of the script that made it.
 
+# Generating the Documentation
+
+To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
+
 # Running the Tests
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`. This will run all the tests in the `spec` folder.
 
 The TestingFramework class is called from each spec file, and contains the assertion handlers. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
-# Generating the Documentation
+# Writing a test
 
-To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
+Here is a snippet of a unit test from [VBSValidator.spec.vbs](../blob/master/spec/VBSValidator.spec.vbs)
+
+```vb
+With CreateObject("includer")
+    Execute(.read("VBSValidator"))
+    Execute(.read("TestingFramework"))
+End With
+
+Dim val : Set val = New VBSValidator 'Class Under Test
+
+With New TestingFramework
+     .describe "VBSValidator class"
+
+     .it "should return True when IsBoolean is given a True"
+
+        .AssertEqual val.IsBoolean(True), True
+
+End With
+```
+
+# Running Your Test
+
+Here is an example of a [test launcher](../blob/master/examples/TestLauncher.vbs)
+
+```vb
+Main
+Sub Main
+    With CreateObject("includer")
+        ExecuteGlobal(.read("VBSTestRunner"))
+    End With
+    Dim testRunner : Set testRunner = New VBSTestRunner
+    With WScript.Arguments
+        If .Count Then
+
+            'if it is desired to run just a single test file, pass it in on the 
+            'command line, using a relative path, relative to the spec folder
+
+            testRunner.SetSpecFile .item(0)
+        End If
+    End With
+
+    'specify the folder containing the tests; path is relative to this script
+
+    testRunner.SetSpecFolder "../spec"
+
+    'run the tests
+
+    testRunner.Run
+End Sub
+```
