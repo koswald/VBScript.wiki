@@ -105,3 +105,5 @@ Sub Main
     testRunner.Run
 End Sub
 ```
+
+By default, the TestRunner looks for files named `*.spec.vbs` (regex `.*\.spec\.vbs`), but this can be changed using the `SetSpecPattern` method.
