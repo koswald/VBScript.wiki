@@ -65,12 +65,13 @@ End With
 Dim val : Set val = New VBSValidator 'Class Under Test
 
 With New TestingFramework
-     .describe "VBSValidator class"
+    .describe "VBSValidator class"
 
-     .it "should return True when IsBoolean is given a True"
+    .it "should return True when IsBoolean is given a True"
 
         .AssertEqual val.IsBoolean(True), True
 
+    ' ' '
 End With
 ```
 
