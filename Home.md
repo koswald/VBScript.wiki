@@ -44,7 +44,7 @@ To generate the documentation, based on code comments, go to the `examples` fold
 
 In the list of the available classes and functions, click an item to expand it.
 
-![Cropped image of the documentation, with a list item expanded](img/doc.png)
+![Cropped image of the documentation, with a list item expanded](../blob/master/img/doc.png)
 
 # Running the Tests
 
