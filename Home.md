@@ -4,8 +4,8 @@
 
 [Features](#features)  
 [Getting Started](#getting-started)  
-[Running the Tests](#running-the-tests)  
 [Generating the Documentation](#generating-the-documentation)
+[Running the Tests](#running-the-tests)
 
 # Features
 
@@ -34,12 +34,33 @@ When you double click the file, a Notepad window should open containing a line l
 
 showing the time the log entry was made, and the filename of the script that made it.
 
+# Generating the Documentation
+
+To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
+
 # Running the Tests
 
 To run the tests, open a console window at the `examples` folder and type `TestLauncher`. This will run all the tests in the `spec` folder.
 
 The TestingFramework class is called from each spec file, and contains the assertion handlers. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
-# Generating the Documentation
+# Writing a test
 
-To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
+Here is a snippet of a [unit test](../blob/master/spec/VBSValidator.vbs)
+
+    With CreateObject("includer")
+        Execute(.read("VBSValidator"))
+        Execute(.read("TestingFramework"))
+    End With
+
+    Dim val : Set val = New VBSValidator 'Class Under Test
+
+    With New TestingFramework
+
+        .describe "VBSValidator class"
+
+        .it "should return True when IsBoolean is given a True"
+
+            .AssertEqual val.IsBoolean(True), True
+
+    End With
