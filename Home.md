@@ -21,15 +21,17 @@
 After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
 
 For example, you can create a .vbs script on the desktop named log.vbs with the following code
-    ```vb
-    With CreateObject("includer")
-        Execute(.read("VBSLogger"))
-    End With
-    Dim log : Set log = New VBSLogger
-    log "this is a log entry"
-    log.View 'open the log for viewing
-    Set log = Nothing
-    ```
+
+```vb
+With CreateObject("includer")
+    Execute(.read("VBSLogger"))
+End With
+Dim log : Set log = New VBSLogger
+log "this is a log entry"
+log.View 'open the log for viewing
+Set log = Nothing
+```
+
 When you double click the file, a Notepad window should open containing a line like this
 
     19:24:39 - log.vbs - this is a log entry
