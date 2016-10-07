@@ -4,8 +4,10 @@
 
 [Features](#features)  
 [Getting Started](#getting-started)  
-[Generating the Documentation](#generating-the-documentation)
-[Running the Tests](#running-the-tests)
+[Generating the Documentation](#generating-the-documentation)  
+[Running the Tests](#running-the-tests)  
+[Writing a test](#writing-a-test)  
+[Running your test](#running-your-test)
 
 # Features
 
@@ -64,3 +66,32 @@ Here is a snippet of a [unit test](../blob/master/spec/VBSValidator.spec.vbs)
             .AssertEqual val.IsBoolean(True), True
 
     End With
+
+# Running Your Test
+
+Here is an example of a [test launcher](../blob/master/examples/TestLauncher.vbs)
+
+    Main
+    Sub Main
+        With CreateObject("includer")
+            ExecuteGlobal(.read("VBSTestRunner"))
+        End With
+        Dim testRunner : Set testRunner = New VBSTestRunner
+        With WScript.Arguments
+            If .Count Then
+
+                'if it is desired to run just a single test file, pass it in on the 
+                'command line, using a relative path, relative to the spec folder
+
+                testRunner.SetSpecFile .item(0)
+            End If
+        End With
+
+        'specify the folder containing the tests; path is relative to this script
+
+        testRunner.SetSpecFolder "../spec"
+
+        'run the tests
+
+        testRunner.Run
+    End Sub
