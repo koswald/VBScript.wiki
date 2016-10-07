@@ -52,48 +52,51 @@ The TestingFramework class is called from each spec file, and contains the asser
 
 Here is a snippet of a [unit test](../blob/master/spec/VBSValidator.spec.vbs)
 
-    With CreateObject("includer")
-        Execute(.read("VBSValidator"))
-        Execute(.read("TestingFramework"))
-    End With
+```vb
+With CreateObject("includer")
+    Execute(.read("VBSValidator"))
+    Execute(.read("TestingFramework"))
+End With
 
-    Dim val : Set val = New VBSValidator 'Class Under Test
+Dim val : Set val = New VBSValidator 'Class Under Test
 
-    With New TestingFramework
+With New TestingFramework
+     .describe "VBSValidator class"
 
-        .describe "VBSValidator class"
+     .it "should return True when IsBoolean is given a True"
 
-        .it "should return True when IsBoolean is given a True"
+        .AssertEqual val.IsBoolean(True), True
 
-            .AssertEqual val.IsBoolean(True), True
-
-    End With
+End With
+```
 
 # Running Your Test
 
 Here is an example of a [test launcher](../blob/master/examples/TestLauncher.vbs)
 
-    Main
-    Sub Main
-        With CreateObject("includer")
-            ExecuteGlobal(.read("VBSTestRunner"))
-        End With
-        Dim testRunner : Set testRunner = New VBSTestRunner
-        With WScript.Arguments
-            If .Count Then
+```vb
+Main
+Sub Main
+    With CreateObject("includer")
+        ExecuteGlobal(.read("VBSTestRunner"))
+    End With
+    Dim testRunner : Set testRunner = New VBSTestRunner
+    With WScript.Arguments
+        If .Count Then
 
-                'if it is desired to run just a single test file, pass it in on the 
-                'command line, using a relative path, relative to the spec folder
+            'if it is desired to run just a single test file, pass it in on the 
+            'command line, using a relative path, relative to the spec folder
 
-                testRunner.SetSpecFile .item(0)
-            End If
-        End With
+            testRunner.SetSpecFile .item(0)
+        End If
+    End With
 
-        'specify the folder containing the tests; path is relative to this script
+    'specify the folder containing the tests; path is relative to this script
 
-        testRunner.SetSpecFolder "../spec"
+    testRunner.SetSpecFolder "../spec"
 
-        'run the tests
+    'run the tests
 
-        testRunner.Run
-    End Sub
+    testRunner.Run
+End Sub
+```
