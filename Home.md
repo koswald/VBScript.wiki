@@ -40,7 +40,11 @@ showing the time the log entry was made, and the filename of the script that mad
 
 # Generating the Documentation
 
-To generate the documentation, based on code comments, go to the examples folder and double click the file Generate-the-docs.vbs. The generated file, TheDocs.html should open automatically in the default browser.
+To generate the documentation, based on code comments, go to the `examples` folder and double click the file `Generate-the-docs.vbs`. The generated file, `TheDocs.html` should open automatically in the default browser.
+
+In the list of the available classes and functions, click an item to expand it.
+
+![Cropped image of the documentation, with a list item expanded](img/doc.png)
 
 # Running the Tests
 
