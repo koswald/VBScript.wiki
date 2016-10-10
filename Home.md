@@ -3,6 +3,7 @@
 [Is VBScript dead or dying?](https://isvbscriptdead.com/) Nope. It shipped with Windows&reg; 98 through Windows 10. There's no getting rid of it! This project is designed to support folks interested in writing VBScript. 
 
 [Features](#features)  
+[Requirements](#requirements)  
 [Getting Started](#getting-started)  
 [Generating the Documentation](#generating-the-documentation)  
 [Running the Tests](#running-the-tests)  
@@ -13,12 +14,16 @@
 
 - A unit test [framework](../blob/master/class/TestingFramework.vbs) and [runner](../blob/master/class/VBSTestRunner.vbs)
 - A logger
-- A documention generator
+- A documentation generator
 - A dependency manager
+
+# Requirements
+
+Some version of Windows@reg; from Windows 98 through Windows 10.
 
 # Getting Started
 
-After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your Windows computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
+After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
 
 For example, you can create a .vbs script on the desktop named log.vbs with the following code
 
