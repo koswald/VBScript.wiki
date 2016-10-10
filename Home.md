@@ -25,7 +25,7 @@ Some version of Windows&reg; from Windows 98 through Windows 10.
 
 After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
 
-For example, you can create a `.vbs` script on the desktop named `log.vbs` with the following code
+For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
 
 ```vb
 'log.vbs
@@ -39,7 +39,7 @@ log.View 'open the log for viewing
 Set log = Nothing
 ```
 
-When you double click `log.vbs`, a Notepad window should open containing a line like this
+when you double click the script, `log.vbs`, a Notepad window should open containing a line like this
 
     19:24:39 - log.vbs - this is a log entry
 
