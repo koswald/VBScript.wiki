@@ -23,7 +23,7 @@ Some version of Windows&reg; is required, from Windows 98 through Windows 10.
 
 # Getting Started
 
-After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun Setup.vbs in order to re-register Includer.wsc.
+After cloning the project, and running the Setup.vbs in the root folder, you can create a script anywhere on your computer and use the provided classes. If you move or rename the `class` folder, you will need to rerun `Setup.vbs` in order to re-register the dependency manager, `Includer.wsc`.
 
 For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
 
