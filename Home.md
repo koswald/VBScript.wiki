@@ -19,7 +19,7 @@
 
 # Requirements
 
-Some version of Windows&reg; from Windows 98 through Windows 10.
+Some version of Windows&reg; is required, from Windows 98 through Windows 10.
 
 # Getting Started
 
