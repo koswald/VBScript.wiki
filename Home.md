@@ -32,6 +32,7 @@ With CreateObject("includer")
     Execute(.read("VBSLogger"))
 End With
 Dim log : Set log = New VBSLogger
+
 log "this is a log entry"
 log.View 'open the log for viewing
 Set log = Nothing
