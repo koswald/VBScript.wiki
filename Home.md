@@ -17,7 +17,7 @@
 - A [logger](../blob/master/class/VBSLogger.vbs)
 - A [documentation generator](../blob/master/class/DocGenerator.vbs)
 - A [dependency manager](../blob/master/class/includer.wsc)
-- An [example](../blob/master/net2com/ReadMe.md) of compiling C# files using the .NET framework compiler for availability to COM, e.g. VBScript.
+- An [example](../blob/tree/master/net2com) of compiling C# files using the .NET framework compiler for availability to COM, e.g. VBScript.
 
 # Requirements
 
