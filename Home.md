@@ -8,7 +8,7 @@
 [Generating the Documentation](#generating-the-documentation)  
 [Running the Tests](#running-the-tests)  
 [Writing a test](#writing-a-test)  
-[Running your test](#running-your-test)
+[Running a test](#running-a-test)
 
 # Features
 
@@ -85,7 +85,7 @@ With New TestingFramework
 End With
 ```
 
-# Running Your Test
+# Running a Test
 
 Here is an example of a [test launcher](../blob/master/examples/TestLauncher.vbs)
 
