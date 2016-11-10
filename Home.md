@@ -26,9 +26,7 @@ Some version of Windows&reg; is required, from Windows 98 through Windows 10.
 
 # Getting Started
 
-After cloning the project, and running `Setup.vbs` in the project folder, you can create a script anywhere on your computer and use the provided classes. If you move or rename the `class` folder, you will need to modify and rerun `Setup.vbs` in order to re-register the dependency manager, `Includer.wsc`.
-
-For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
+After cloning the project, and running `Setup.vbs` in the project folder, you can create a script anywhere on your computer and use the provided classes. For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
 
 ```vb
 'log.vbs
@@ -46,7 +44,9 @@ when you double click the script, `log.vbs`, a Notepad window should open contai
 
     19:24:39 - log.vbs - this is a log entry
 
-showing the time the log entry was made, and the filename of the script that made it.
+showing the time the log entry was made, and the filename of the script that made it.  
+
+If you move or rename the `class` folder, you will need to modify and rerun `Setup.vbs` in order to re-register the dependency manager, `Includer.wsc`.
 
 # Generating the Documentation
 
