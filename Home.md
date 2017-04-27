@@ -87,7 +87,7 @@ End With
 
 # Running a Test
 
-Here is an example of a [test launcher](../blob/master/examples/TestLauncher.vbs)
+Here is an example of a [test launcher](../blob/master/examples/test%20launchers/TestLauncher.vbs)
 
 ```vb
 Main
