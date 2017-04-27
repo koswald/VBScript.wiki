@@ -58,7 +58,7 @@ In the list of the available classes and functions, click an item to expand it.
 
 # Running the Tests
 
-To run the tests, open a console window at the `examples` folder and type `TestLauncher`. This will run all the tests in the `spec` folder.
+To run the tests, open a console window at the `examples\test launchers` folder and type `TestLauncher`. This will run all of the standard tests in the `spec` folder.
 
 The TestingFramework class is called from each spec file, and contains the assertion handlers. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
 
