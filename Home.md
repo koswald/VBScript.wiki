@@ -93,7 +93,7 @@ Here is an example of a [test launcher](../blob/master/examples/test%20launchers
 Main
 Sub Main
     With CreateObject("includer")
-        ExecuteGlobal(.read("VBSTestRunner"))
+        Execute(.read("VBSTestRunner"))
     End With
     Dim testRunner : Set testRunner = New VBSTestRunner
     With WScript.Arguments
