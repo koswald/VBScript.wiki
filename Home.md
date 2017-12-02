@@ -12,7 +12,7 @@
 
 # Features
 
-- A [unit testing framework](../blob/master/class/TestingFramework.vbs) 
+- A [testing framework](../blob/master/class/TestingFramework.vbs) 
   and [test runner](../blob/master/class/VBSTestRunner.vbs)
 - A [logger](../blob/master/class/VBSLogger.vbs)
 - A [documentation generator](../blob/master/class/DocGenerator.vbs)
