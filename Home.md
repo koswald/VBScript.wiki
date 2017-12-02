@@ -54,7 +54,7 @@ To generate the documentation, based on code comments, go to the `examples\docum
 
 In the list of the available classes and functions, click an item to expand it.
 
-![Cropped image of the documentation, with a list item expanded](../blob/master/docs/img/doc.png)
+![Cropped image of the documentation, with a list item expanded](https://github.com/koswald/vbscript/blob/master/docs/img/doc.png)
 
 # Running the Tests
 
