@@ -16,7 +16,7 @@
   and [test runner](../blob/master/class/VBSTestRunner.vbs)
 - A [logger](../blob/master/class/VBSLogger.vbs)
 - A [documentation generator](../blob/master/class/DocGenerator.vbs)
-- A [dependency manager](../blob/master/class/includer.wsc)
+- A [dependency manager](../blob/master/docs/VBScriptClasses.md#includer)
 - An [example of compiling C# files](../blob/master/.Net) using the .NET framework compiler for availability to COM, e.g. VBScript.
 - A [troubleshooter](../blob/master/fixer) for problems related to `.vbs`, `.wsf`, and `.hta` scripts not working.
 
