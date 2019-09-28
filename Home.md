@@ -98,7 +98,7 @@ Here is an example of a [test suite](../blob/master/spec/suite/TestLauncherStand
 ```vb
 Main
 Sub Main
-    With CreateObject("includer")
+    With CreateObject("VBScripting.Includer")
         Execute(.read("VBSTestRunner"))
     End With
     Dim testRunner : Set testRunner = New VBSTestRunner
