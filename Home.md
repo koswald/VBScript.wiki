@@ -99,7 +99,7 @@ Here is an example of a [test suite](../blob/master/spec/suite/TestLauncherStand
 Main
 Sub Main
     With CreateObject("VBScripting.Includer")
-        Execute(.read("VBSTestRunner"))
+        Execute .read("VBSTestRunner")
     End With
     Dim testRunner : Set testRunner = New VBSTestRunner
     With WScript.Arguments
