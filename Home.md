@@ -64,7 +64,7 @@ To run the VBSArrays class test, for example, open a console window at the `spec
 
 ```vb
 cscript VBSArrays.spec.vbs
-'''
+```
 
 To run a suite of tests using the VBSTestRunner class, double click one of the files in the `spec\suite` folder. 
 
