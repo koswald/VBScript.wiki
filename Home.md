@@ -30,8 +30,8 @@ After cloning the project, and running `Setup.bat` in the project folder, you ca
 
 ```vb
 'log.vbs
-With CreateObject("includer")
-    Execute(.read("VBSLogger"))
+With CreateObject("VBScripting.Includer")
+    Execute .read("VBSLogger")
 End With
 Dim log : Set log = New VBSLogger
 
