@@ -18,7 +18,7 @@
 - A [documentation generator](../blob/master/class/DocGenerator.vbs)
 - A [dependency manager](../blob/master/docs/VBScriptClasses.md#includer)
 - An [example of compiling C# files](../blob/master/.Net) using the .NET framework compiler for availability to COM, e.g. VBScript.
-- A [troubleshooter](../blob/master/fixer) for problems related to `.vbs`, `.wsf`, and `.hta` scripts not working.
+- A [troubleshooter](../blob/master/examples/Fixer.md) for problems related to `.vbs`, `.wsf`, and `.hta` scripts not working.
 
 # Requirements
 
