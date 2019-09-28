@@ -52,24 +52,30 @@ If you move or rename the `class` folder, you will need to modify and rerun `Set
 
 To generate or regenerate the VBScript documentation based on code comments, go to the `examples` folder and double click the file `Generate-the-VBScript-docs.vbs`. To generate the C# docs from code comments, double click `Generate-the-CSharp-docs.vbs`. Note: To regenerate the C# docs after making changes to code comments, the .cs file must be recompiled before running the .vbs script, in order to regenerate the .xml file.
 
+An .html version and an .md version is generated for both VBScript and C# documentation.
+
 In the list of the available classes and functions, click an item to expand it.
 
 ![Cropped image of the documentation, with a list item expanded](https://github.com/koswald/vbscript/blob/master/docs/img/doc.png)
 
 # Running the Tests
 
-To run the tests, open a console window at the `examples\test launchers` folder and type `TestLauncher`. This will run all of the standard tests in the `spec` folder.
+To run the VBSArrays class test, for example, open a console window at the `spec` folder and type
 
-The TestingFramework class is called from each spec file, and contains the assertion handlers. The VBSTestRunner class is what calls the appropriate test(s) and handles the results and errors. Mocking is not supported yet, and may never be, but it certainly *could* be implemented with VBScript.
+```vb
+cscript VBSArrays.spec.vbs
+'''
+
+To run a suite of tests using the VBSTestRunner class, double click one of the files in the `spec\suite` folder. 
 
 # Writing a test
 
 Here is a snippet of a unit test from [VBSValidator.spec.vbs](../blob/master/spec/VBSValidator.spec.vbs)
 
 ```vb
-With CreateObject("includer")
-    Execute(.read("VBSValidator"))
-    Execute(.read("TestingFramework"))
+With CreateObject("VBScripting.Includer")
+    Execute .read("VBSValidator")
+    Execute .read("TestingFramework")
 End With
 
 Dim val : Set val = New VBSValidator 'Class Under Test
@@ -87,7 +93,7 @@ End With
 
 # Running a Test
 
-Here is an example of a [test launcher](../blob/master/examples/test%20launchers/TestLauncherStandard.vbs)
+Here is an example of a [test suite](../blob/master/spec/suite/TestLauncherStandard.vbs)
 
 ```vb
 Main
@@ -116,4 +122,4 @@ Sub Main
 End Sub
 ```
 
-By default, the TestRunner looks for files named `*.spec.vbs` (regex `.*\.spec\.vbs`), but this can be changed using the `SetSpecPattern` method. The command line parameter for specifying a single test takes a relative path, not a regular expression.
+By default, the TestRunner looks for files named `*.spec.vbs`, but this can be changed using the `SetSpecPattern` method.
