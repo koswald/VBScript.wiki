@@ -50,7 +50,7 @@ If you move or rename the `class` folder, you will need to modify and rerun `Set
 
 # Generating the Documentation
 
-To generate the documentation, based on code comments, go to the `examples\documentation generator` folder and double click the file `Generate-the-docs.vbs`. The generated file, `TheDocs.html` should open automatically in the default browser.
+To generate or regenerate the VBScript documentation based on code comments, go to the `examples` folder and double click the file `Generate-the-VBScript-docs.vbs`. To generate the C# docs from code comments, double click `Generate-the-CSharp-docs.vbs`. Note: To regenerate the C# docs after making changes to code comments, the .cs file must be recompiled before running the .vbs script, in order to regenerate the .xml file.
 
 In the list of the available classes and functions, click an item to expand it.
 
