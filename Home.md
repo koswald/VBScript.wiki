@@ -26,7 +26,7 @@ Some version of Windows&reg; is required, from Windows 98 through Windows 10.
 
 # Getting Started
 
-After cloning the project, and running `Setup.bat` in the project folder, you can create a script anywhere on your computer and use the provided classes. For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
+After cloning the project, and running `Setup.vbs` in the project folder, you can create a script anywhere on your computer and use the provided classes. For example, if you create a `.vbs` script on the desktop named `log.vbs` with the following code,
 
 ```vb
 'log.vbs
